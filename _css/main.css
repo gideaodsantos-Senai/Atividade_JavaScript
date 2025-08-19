@@ -1,0 +1,44 @@
+p {
+    font-weight: bold;
+    color: blue;
+    font-family: arial;
+    font-size: 32px;
+
+
+}
+
+#Bverde {
+    background-color: green;
+    color: white;
+    padding: 50px 30px;
+    border-radius: 5px;
+}
+
+#Bvermelho {
+    background-color: red;
+    color: white;
+    padding: 50px 30px;
+    border-radius: 5px;
+}
+
+#Bamarelo {
+    background-color: yellow;
+    color: black;
+    padding: 50px 30px;
+    border-radius: 5px;
+}
+
+#title {
+    color: red;
+    font-family: Roboto;
+    text-align: center;
+    border: 5px solid purple;
+    font-size: 48px;
+
+}
+
+img {
+    display: flex;
+    justify-self: center;
+}
+
